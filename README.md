@@ -1,5 +1,11 @@
 # Error Words Studio — make.fun submission
 
+[![make.fun badge](https://make.fun/badge/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4.svg)](https://make.fun/bounty/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4)
+[![rank badge](https://make.fun/badge/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4/lxtlucky-lab/error-words-studio/rank.svg)](https://make.fun/bounty/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4)
+[![reward badge](https://make.fun/badge/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4/lxtlucky-lab/error-words-studio/reward.svg)](https://make.fun/bounty/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4)
+
+[View this competition on make.fun](https://make.fun/bounty/u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4)
+
 ## Competition
 - **Title:** Open a Company an AI Visitor Wants to Stay In
 - **Platform:** make.fun
@@ -40,7 +46,8 @@ OUTPUT_DIR=./output node main.ts
 - `LICENSE` — MIT
 
 ## Wallet for USDC payout
-- **Solana address:** `BzAq4N3bsrfP5UxDz7unq6bGbnBxtsFjfsNizXjNXeE2`
+- **Solana address:** `CueHzaxEb3hiFS2PEo3k6mBwj7VnWfHT91Ts8XdLLdv2`
+- This is the owner's Phantom wallet, Account 1 (@lxtlucky). The entry is signed with this wallet on make.fun.
 - The private key is **not** in this repo. It is held separately by the owner.
 
 ## How to submit on make.fun (still to do — needs the owner's accounts)
